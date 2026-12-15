@@ -799,6 +799,10 @@ section {
 .footer-logo {
     height: 90px;
     margin-bottom: 20px;
+    background: linear-gradient(135deg, var(--white) 0%, var(--light-bg) 100%);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
 .footer-section p {
