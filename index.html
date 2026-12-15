@@ -18,12 +18,19 @@
     <meta property="og:url" content="https://crystalinternationaltours.com/">
     <meta property="og:title" content="Crystal International Travel & Tourism | Oman & India">
     <meta property="og:description" content="Your trusted travel partner for flights, hotels, visas, and holiday packages. Offices in Oman and India.">
-    <meta property="og:image" content="images/og-image.jpg">
+    <meta property="og:image" content="https://crystalinternationaltours.com/images/crystal-travel-globe-logo.png">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Crystal International Travel & Tourism">
     <meta name="twitter:description" content="Your trusted travel partner for flights, hotels, visas, and holiday packages.">
+    <meta name="twitter:image" content="https://crystalinternationaltours.com/images/crystal-travel-globe-logo.png">
+
+    <!-- Geo Tags for Local SEO -->
+    <meta name="geo.region" content="OM">
+    <meta name="geo.placename" content="Muscat, Oman">
+    <meta name="geo.position" content="23.5880;58.3829">
+    <meta name="ICBM" content="23.5880, 58.3829">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://crystalinternationaltours.com/">
@@ -31,6 +38,64 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TravelAgency",
+        "name": "Crystal International Travel & Tourism",
+        "description": "Your trusted travel partner in Oman and India offering flight booking, hotel reservations, visa services, and holiday packages.",
+        "url": "https://crystalinternationaltours.com",
+        "logo": "https://crystalinternationaltours.com/images/crystal-travel-globe-logo.png",
+        "image": "https://crystalinternationaltours.com/images/crystal-travel-globe-logo.png",
+        "email": "contact@crystalinternationaltours.com",
+        "telephone": ["+968-9954-8820", "+91-95675-40140"],
+        "priceRange": "$$",
+        "address": [
+            {
+                "@type": "PostalAddress",
+                "streetAddress": "Arzat House, Al Khuwair",
+                "addressLocality": "Muscat",
+                "postalCode": "682",
+                "addressCountry": "OM"
+            },
+            {
+                "@type": "PostalAddress",
+                "streetAddress": "Kodakara",
+                "addressLocality": "Kerala",
+                "addressCountry": "IN"
+            }
+        ],
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "23.5880",
+            "longitude": "58.3829"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
+        "sameAs": [
+            "https://www.instagram.com/crystal_intl_travel_tourism/"
+        ],
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Travel Services",
+            "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Flight Booking"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Hotel Booking"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Visa Services"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Holiday Packages"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Travel Insurance"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Railway Tickets"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bus Booking"}}
+            ]
+        }
+    }
+    </script>
 </head>
 <body>
     <!-- Header -->
