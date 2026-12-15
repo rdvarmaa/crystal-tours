@@ -76,16 +76,11 @@ img {
 .logo img {
     height: 120px;
     width: auto;
-    border-radius: 10px;
-    padding: 8px;
-    background: linear-gradient(135deg, var(--white) 0%, var(--light-bg) 100%);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
     transition: var(--transition);
 }
 
 .logo img:hover {
     transform: scale(1.03);
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
 
 .nav-menu {
@@ -733,10 +728,6 @@ section {
 .footer-logo {
     height: 90px;
     margin-bottom: 20px;
-    background: linear-gradient(135deg, var(--white) 0%, var(--light-bg) 100%);
-    padding: 10px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
 .footer-section p {
